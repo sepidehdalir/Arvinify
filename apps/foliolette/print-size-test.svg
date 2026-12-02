@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="180mm" height="135mm" viewBox="0 0 180 135" role="img" aria-labelledby="title desc">
+<title id="title">Foliolette exact-size print test</title><desc id="desc">A 2 by 3 inch rectangle, a one-inch line, and a 50-millimeter line for checking print scaling.</desc>
+<rect width="180" height="135" fill="white"/>
+<g fill="#151515" font-family="Arial, sans-serif">
+<text x="10" y="13" font-size="6" font-weight="bold">Exact-size print test</text>
+<text x="10" y="21" font-size="3.6">Print at Actual Size or 100% and measure between the centerlines.</text>
+<text x="10" y="28" font-size="3.6">Any mismatch means the print workflow scaled this page.</text>
+<text x="48.1" y="61" text-anchor="middle" font-size="5" font-weight="bold">3 × 2 inches</text>
+<text x="48.1" y="69" text-anchor="middle" font-size="4">76.2 × 50.8 mm</text>
+<text x="105" y="50" font-size="4">1 inch / 25.4 mm</text>
+<text x="105" y="76" font-size="4">50 mm</text>
+<text x="10" y="110" font-size="3.6">If the page is scaled, open it in a print viewer with a scaling control.</text>
+<text x="10" y="118" font-size="3.6">Reprint once and check both axes before printing a batch.</text>
+<text x="10" y="129" font-size="3.6">arvinify.com/apps/foliolette/</text>
+</g>
+<g fill="none" stroke="#151515" stroke-width=".3">
+<rect x="10" y="37" width="76.2" height="50.8"/>
+<path d="M105 56h25.4m-25.4-2.5v5m25.4-5v5M105 82h50m-50-2.5v5m50-5v5"/>
+</g></svg>
